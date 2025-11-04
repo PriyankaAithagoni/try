@@ -1,0 +1,5 @@
+right click in folder -->enter
+show more options
+open git bash here
+git init
+.git folder created in folder
